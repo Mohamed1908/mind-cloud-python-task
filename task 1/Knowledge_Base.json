@@ -1,0 +1,20 @@
+{
+  "questions": [
+    {
+      "question": "hello",
+      "answer": "hi, how are you doin , I would like to know your name"
+    },
+    {
+      "question": "hi , my name is mohamed.",
+      "answer": "hi mohamed, It's nice to meet you"
+    },
+    {
+      "question": "hi",
+      "answer": "hello, I'd like to know your name"
+    },
+    {
+      "question": "mohamed",
+      "answer": "nice to meet you"
+    }
+  ]
+}
